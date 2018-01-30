@@ -1,1 +1,1 @@
-This is the home for all customer-facing DotWalk documentation.
+This is the home for all DotWalk product documentation.
