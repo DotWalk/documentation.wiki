@@ -1,0 +1,1 @@
+A general purpose cache for the ServiceNow Platform.
