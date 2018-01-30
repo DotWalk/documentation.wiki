@@ -34,12 +34,12 @@ Invalidation Events:
 
 ### Table-write Invalidation (Optional)
 
-Every cache can be invalidated when a table (or multiple) changes. This is configurable through the cache builder APIs.
+Every cache can be invalidated when a table (or multiple) changes. This is configurable through the cache builder APIs. When the table is subject to a write operation, the entire dependent cache is invalidated.
 
 Purpose: sanity
 
 Invalidation Events:
-* Scheduled pruning; every 1 minute a scheduled worker thread will prune every cache of stale entries invalidated by a table write operation
+* Scheduled pruning; every 1 minute a scheduled worker thread will prune stale caches invalidated by a table write operation
 
 ### Cluster Invalidation
 
