@@ -1,0 +1,1 @@
+[Cache](https://github.com/DotWalk/documentation/wiki/Cache)
